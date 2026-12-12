@@ -1,0 +1,17 @@
+id,name,category_id,category_name,price,unit,description,image,is_featured,in_stock
+KFC01,Gà rán truyền thống (1 miếng),CAT01,Gà rán,40000,VND,Gà rán tẩm 11 loại gia vị bí truyền giòn thơm hấp dẫn.,images/ga-ran.svg,true,true
+KFC02,Gà rán giòn cay (1 miếng),CAT01,Gà rán,42000,VND,Gà rán phủ lớp bột giòn cay đậm đà chuẩn vị KFC.,images/ga-ran.svg,false,true
+KFC03,Gà rán (3 miếng),CAT01,Gà rán,115000,VND,Phần 3 miếng gà rán vàng rụm tùy chọn truyền thống hoặc giòn cay.,images/ga-ran.svg,false,true
+KFC04,Cánh gà giòn cay (3 miếng),CAT01,Gà rán,69000,VND,Cánh gà chiên giòn cay nóng hổi thơm ngon khó cưỡng.,images/ga-ran.svg,false,true
+KFC05,Burger Zinger,CAT02,Burger & Cơm,55000,VND,Phi lê gà giòn cay kèm xà lách tươi và sốt mayonnaise.,images/ga-ran.svg,false,true
+KFC06,Burger Tôm,CAT02,Burger & Cơm,49000,VND,Nhân tôm chiên giòn rụm kết hợp sốt tartar béo nhẹ.,images/ga-ran.svg,false,true
+KFC07,Cơm gà rán,CAT02,Burger & Cơm,52000,VND,Cơm trắng dẻo ăn kèm 1 miếng gà rán và xà lách tươi.,images/ga-ran.svg,false,true
+KFC08,Khoai tây chiên (vừa),CAT03,Món ăn kèm,20000,VND,Khoai tây cắt sợi chiên vàng giòn rụm vừa miệng.,images/khoai-tay-chien.svg,true,true
+KFC09,Khoai tây chiên (lớn),CAT03,Món ăn kèm,32000,VND,Phần khoai tây chiên cỡ lớn giòn tan phù hợp chia sẻ.,images/khoai-tay-chien.svg,false,true
+KFC10,Khoai tây nghiền (vừa),CAT03,Món ăn kèm,18000,VND,Khoai tây nghiền mịn béo ngậy phủ sốt gravy đậm đà.,images/khoai-tay-chien.svg,false,true
+KFC11,Bắp cải trộn (vừa),CAT03,Món ăn kèm,18000,VND,Salad bắp cải và cà rốt giòn mát giúp cân bằng vị giác.,images/khoai-tay-chien.svg,false,true
+KFC12,Pepsi (ly vừa),CAT04,Thức uống,10000,VND/ly,Nước ngọt có gas mát lạnh sảng khoái giải nhiệt tức thì.,images/pepsi.svg,true,true
+KFC13,Pepsi không calo (ly vừa),CAT04,Thức uống,12000,VND/ly,Hương vị Pepsi sảng khoái không đường ít calo.,images/pepsi.svg,false,true
+KFC14,Trà đào hạt chia,CAT04,Thức uống,25000,VND/ly,Trà đào thanh mát kết hợp hạt chia bổ dưỡng.,images/pepsi.svg,false,true
+KFC15,Combo Gà Rán Tiết Kiệm,CAT05,Combo tiết kiệm,65000,VND,Gồm 1 gà rán + 1 khoai tây chiên vừa + 1 Pepsi mát lạnh.,images/ga-ran.svg,false,true
+KFC16,Cocacola (ly vừa),CAT04,Thức uống,10000,VND/ly,Nước ngọt có gas mát lạnh sảng khoái giải nhiệt tức thì.,images/Cocacola.svg,true,true

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <!-- Golden Fries -->
+  <g stroke="#b87b00" stroke-width="3" stroke-linejoin="round">
+    <rect x="78" y="42" width="16" height="72" rx="4" transform="rotate(-10 78 42)" fill="#ffd23f"/>
+    <rect x="98" y="30" width="16" height="82" rx="4" transform="rotate(-4 98 30)" fill="#ffdf66"/>
+    <rect x="120" y="24" width="16" height="88" rx="4" fill="#ffc821"/>
+    <rect x="142" y="32" width="16" height="80" rx="4" transform="rotate(5 142 32)" fill="#ffdf66"/>
+    <rect x="164" y="44" width="16" height="70" rx="4" transform="rotate(12 164 44)" fill="#ffd23f"/>
+  </g>
+
+  <!-- Red Carton -->
+  <path d="M64 88 C95 104 165 104 196 88 L178 198 L82 198 Z" fill="#f40022" stroke="#1f1f1f" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- White Accent Stripe -->
+  <path d="M77 140 L183 140 L180 156 L80 156 Z" fill="#ffffff"/>
+  <text x="130" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#f40022">FRIES</text>
+</svg>
