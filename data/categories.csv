@@ -1,0 +1,6 @@
+category_id,category_name,description,display_order
+CAT01,Gà rán,Các món gà rán giòn cay và truyền thống chuẩn vị KFC,1
+CAT02,Burger & Cơm,Burger gà giòn và cơm gà nóng hổi tiện lợi,2
+CAT03,Món ăn kèm,Khoai tây chiên và các món ăn nhẹ đi kèm,3
+CAT04,Thức uống,Nước ngọt có gas và đồ uống giải nhiệt,4
+CAT05,Combo tiết kiệm,Phần ăn kết hợp tiết kiệm cho cá nhân và nhóm,5

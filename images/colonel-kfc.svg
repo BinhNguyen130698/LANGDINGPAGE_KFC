@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360">
+  <!-- Background badge -->
+  <circle cx="180" cy="180" r="165" fill="#ffffff" stroke="#f40022" stroke-width="10"/>
+  <circle cx="180" cy="180" r="150" fill="#f2f2f2"/>
+
+  <!-- White Suit & Shoulders -->
+  <path d="M70 325 C75 262 118 238 180 238 C242 238 285 262 290 325 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Suit Lapels -->
+  <path d="M135 242 L168 308 L180 285 L192 308 L225 242" fill="none" stroke="#1f1f1f" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Shirt Collar -->
+  <path d="M150 235 L180 264 L210 235" fill="#ffffff" stroke="#1f1f1f" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- Classic Black String Bow Tie -->
+  <path d="M180 263 L152 252 L152 274 Z" fill="#1f1f1f"/>
+  <path d="M180 263 L208 252 L208 274 Z" fill="#1f1f1f"/>
+  <path d="M174 266 L158 300" stroke="#1f1f1f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M186 266 L202 300" stroke="#1f1f1f" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="180" cy="263" r="6" fill="#1f1f1f"/>
+
+  <!-- Neck -->
+  <rect x="162" y="205" width="36" height="36" rx="12" fill="#f8d2b6" stroke="#1f1f1f" stroke-width="4.5"/>
+
+  <!-- Ears -->
+  <circle cx="116" cy="155" r="13" fill="#f8d2b6" stroke="#1f1f1f" stroke-width="4.5"/>
+  <circle cx="244" cy="155" r="13" fill="#f8d2b6" stroke="#1f1f1f" stroke-width="4.5"/>
+
+  <!-- Face -->
+  <rect x="122" y="96" width="116" height="122" rx="54" fill="#fde0c8" stroke="#1f1f1f" stroke-width="5"/>
+
+  <!-- White Hair -->
+  <path d="M116 142 C110 88 142 62 180 62 C218 62 250 88 244 142 C236 116 218 106 180 104 C142 106 124 116 116 142 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M150 74 C168 65 196 66 212 78" fill="none" stroke="#d9d9d9" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Eyebrows -->
+  <path d="M138 128 Q152 121 166 127" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M138 128 Q152 121 166 127" fill="none" stroke="#1f1f1f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M194 127 Q208 121 222 128" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M194 127 Q208 121 222 128" fill="none" stroke="#1f1f1f" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Glasses -->
+  <rect x="133" y="136" width="38" height="28" rx="8" fill="#ffffff" fill-opacity="0.35" stroke="#1f1f1f" stroke-width="4.5"/>
+  <rect x="189" y="136" width="38" height="28" rx="8" fill="#ffffff" fill-opacity="0.35" stroke="#1f1f1f" stroke-width="4.5"/>
+  <line x1="171" y1="148" x2="189" y2="148" stroke="#1f1f1f" stroke-width="4.5"/>
+
+  <!-- Eyes -->
+  <circle cx="152" cy="150" r="4.5" fill="#1f1f1f"/>
+  <circle cx="208" cy="150" r="4.5" fill="#1f1f1f"/>
+
+  <!-- Nose -->
+  <path d="M180 148 L174 168 Q180 173 186 168" fill="none" stroke="#d99f7c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Mustache & Goatee -->
+  <path d="M144 182 C156 172 172 173 180 180 C188 173 204 172 216 182 C205 190 190 189 180 184 C170 189 155 190 144 182 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M167 196 L193 196 L186 223 Q180 229 174 223 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Warm Smile -->
+  <path d="M166 189 Q180 198 194 189" fill="none" stroke="#f40022" stroke-width="4" stroke-linecap="round"/>
+</svg>

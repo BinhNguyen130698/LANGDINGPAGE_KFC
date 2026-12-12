@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <!-- Fried Chicken Drumsticks -->
+  <g stroke="#7a3b0e" stroke-width="4" stroke-linejoin="round">
+    <!-- Left piece -->
+    <ellipse cx="95" cy="76" rx="28" ry="34" transform="rotate(-22 95 76)" fill="#d97b29"/>
+    <circle cx="80" cy="60" r="10" fill="#e6923f" stroke="none"/>
+    <!-- Center piece -->
+    <ellipse cx="132" cy="64" rx="30" ry="36" fill="#c96b1c"/>
+    <circle cx="122" cy="48" r="11" fill="#df822c" stroke="none"/>
+    <!-- Right piece -->
+    <ellipse cx="166" cy="78" rx="27" ry="33" transform="rotate(24 166 78)" fill="#d97b29"/>
+    <circle cx="176" cy="62" r="9" fill="#e6923f" stroke="none"/>
+  </g>
+
+  <!-- KFC Red & White Striped Bucket -->
+  <path d="M58 92 L202 92 L184 202 L76 202 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M74 92 L102 92 L108 202 L87 202 Z" fill="#f40022"/>
+  <path d="M122 92 L138 92 L138 202 L122 202 Z" fill="#f40022"/>
+  <path d="M158 92 L186 92 L173 202 L152 202 Z" fill="#f40022"/>
+  <path d="M58 92 L202 92 L184 202 L76 202 Z" fill="none" stroke="#1f1f1f" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- Bucket Rim -->
+  <rect x="52" y="84" width="156" height="16" rx="8" fill="#f40022" stroke="#1f1f1f" stroke-width="4"/>
+
+  <!-- Center Badge -->
+  <rect x="94" y="128" width="72" height="34" rx="8" fill="#ffffff" stroke="#1f1f1f" stroke-width="3.5"/>
+  <text x="130" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="18" fill="#f40022">KFC</text>
+</svg>
